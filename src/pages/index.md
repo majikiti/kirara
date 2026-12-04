@@ -44,3 +44,4 @@ KCCTきらら同好会は会員を新規募集中です。TwitterのDMへどう�
 - [2024-ut-adc2](2024-ut-adc2)
 - [2025first](2025first)
 - [kcctfes](kcctfes)
+- [2026-ut-adc2](2026-ut-adc2)
