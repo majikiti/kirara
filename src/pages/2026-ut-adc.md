@@ -2,7 +2,7 @@
 layout: ~/components/ArticleLayout.astro
 title: きらら各誌のちょっとちょっとなよもやま話
 author: 網野いちほ
-date: 2026/12/DD
+date: 2026/12/14
 ---
 
 ## はじめに
